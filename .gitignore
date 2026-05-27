@@ -1,0 +1,13 @@
+# Secrets - never commit real credentials
+esphome/secrets.yaml
+
+# ESPHome build artifacts
+.esphome/
+build/
+
+# Mac OS
+.DS_Store
+
+# Python
+__pycache__/
+*.pyc
